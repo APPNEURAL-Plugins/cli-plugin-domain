@@ -1,4 +1,4 @@
-# @appneural/plugin-domain
+# @appneural/cli-plugin-domain
 
 plugin-domain plugin for APPNEURAL CLI
 
